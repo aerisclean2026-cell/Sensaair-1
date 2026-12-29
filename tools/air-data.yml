@@ -1,5 +1,5 @@
 # Copy of the file that belongs at .github/workflows/air-data.yml on GitHub.
-# Gets the official station readings every hour for the Live air page.
+# Gets the official station readings every hour for the air quality page.
 name: Update air quality data
 on:
   schedule:

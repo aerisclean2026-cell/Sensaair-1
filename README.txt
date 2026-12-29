@@ -16,14 +16,13 @@ to remove the "Draft website" line at the top.
 
 CHANGE OTHER TEXT
 Open the page's .html file in the same way, change the words, and save.
-  index.html      Home
+  index.html      Air quality (the home page)
   products.html   Products
   app.html        App
-  air.html        Live air
   contact.html    Contact
-The example log on Home and App, and the pictures of the app, use made-up readings.
+The example log on App, and the pictures of the app, use made-up readings.
 
-LIVE AIR PAGE
+AIR QUALITY PAGE
 The weather and map work once the site is online. The air quality numbers are
 made-up samples, marked in yellow, until you switch on the official readings:
 1. Make a free account at https://www.data.gov.in and copy your API key.
@@ -41,7 +40,8 @@ CHANGE THE COLOURS
 Open css/style.css. The main colours are at the top.
 
 THE OTHER FILES
-  js/air.js    runs the Live air page
+  js/air.js    runs the air quality page
+  js/settings.js  the settings in the top bar
   js/maplibre/ the map software, free to use (licence inside)
   tools/       gets the official air readings on GitHub
   js/site.js   fills the pages from content.js

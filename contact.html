@@ -5,15 +5,19 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="images/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
+<script src="js/settings.js"></script>
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
 <p class="draft">Draft website. Products marked “Sample” and their readings are made up.</p>
-<header class="nav"><div class="in"><a class="brand" href="index.html">Sensaari</a><nav aria-label="Pages"><a href="index.html">Home</a><a href="products.html">Products</a><a href="app.html">App</a><a href="air.html">Live air</a><a href="contact.html" aria-current=page>Contact</a></nav></div></header>
+<header class="nav"><div><a class="brand" href="index.html">Sensaari</a>
+<form class="find" id="search" role="search" action="index.html"><button aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500L21 21"/></svg></button><input id="city" name="city" aria-label="City" placeholder="Search a city" list="cities" autocomplete="off" enterkeyhint="search"><datalist id="cities"></datalist></form>
+<nav aria-label="Pages"><a href="index.html">Air quality</a><a href="index.html#places">Ranking</a><button id="shop" aria-expanded="false" aria-controls="menu">Products<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.500l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><a href="app.html">App</a><a href="contact.html" aria-current=page>Contact</a></nav>
+<div class="set"><label>AQI standard<select id="std"><option value="in">India</option><option value="us">US</option></select></label><label>Unit<select id="unit"><option value="C">°C</option><option value="F">°F</option></select></label><button id="lights" aria-label="Dark mode" title="Lights on or off"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="moon"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="sun"><circle cx="12" cy="12" r="4.500"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.400 1.400M17.600 17.600L19 19M19 5l-1.400 1.400M6.400 17.600L5 19"/></svg></button></div></div><div id="menu" hidden></div></header>
 <main id="main">
 <section class="band blue"><div class="in"><h1>Contact us</h1><p class="lead">Ask about a product, the app or an order.</p></div></section>
 <section class="band"><div class="in two" style="align-items:start"><form id="ask"><label>Your name<input id="name" autocomplete="name" required></label><label>Your email<input id="from" type="email" autocomplete="email" required></label><label>What is it about?<select id="product"></select></label><label>Message<textarea id="message" required></textarea></label><div><button class="btn">Write the email</button></div><p id="said" role="status"></p></form><dl class="reach" id="reach"></dl></div></section>
 </main>
-<footer class="foot"><div class="in"><a class="brand" href="index.html">Sensaari</a><nav aria-label="Footer"><a href="index.html">Home</a><a href="products.html">Products</a><a href="app.html">App</a><a href="air.html">Live air</a><a href="contact.html">Contact</a></nav></div></footer>
+<footer class="foot"><div class="in"><a class="brand" href="index.html">Sensaari</a><nav aria-label="Footer"><a href="index.html">Air quality</a><a href="index.html#places">Ranking</a><a href="products.html">Products</a><a href="app.html">App</a><a href="contact.html">Contact</a></nav></div></footer>
 <script src="content.js"></script>
 <script src="js/site.js"></script>
 </body></html>
