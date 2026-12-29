@@ -1,0 +1,29 @@
+# Copy of the file that belongs at .github/workflows/air-data.yml on GitHub.
+# Gets the official station readings every hour for the Live air page.
+name: Update air quality data
+on:
+  schedule:
+    - cron: '25 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: air-data
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Get the readings
+        run: mkdir out && node tools/get-air.mjs out/air.json
+        env:
+          DATA_GOV_KEY: ${{ secrets.DATA_GOV_KEY }}
+      - name: Save them on the air-data branch
+        working-directory: out
+        run: |
+          git init -q -b air-data
+          git add air.json
+          git -c user.name=air-data -c user.email=air-data@users.noreply.github.com commit -qm "Update air quality data"
+          git push -q --force "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" air-data
+        env:
+          TOKEN: ${{ github.token }}

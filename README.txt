@@ -19,13 +19,31 @@ Open the page's .html file in the same way, change the words, and save.
   index.html      Home
   products.html   Products
   app.html        App
+  air.html        Live air
   contact.html    Contact
 The example log on Home and App, and the pictures of the app, use made-up readings.
+
+LIVE AIR PAGE
+The weather and map work once the site is online. The air quality numbers are
+made-up samples, marked in yellow, until you switch on the official readings:
+1. Make a free account at https://www.data.gov.in and copy your API key.
+2. On GitHub, open your repository, then Settings, Secrets and variables, Actions.
+   Choose New repository secret. Name: DATA_GOV_KEY   Secret: your key.
+   Never put the key in content.js or any other file. Those are public.
+3. Choose Add file, Create new file. Name it  .github/workflows/air-data.yml
+   Paste in everything from tools/air-data.yml, then Commit changes.
+4. Open the Actions tab, choose "Update air quality data", then Run workflow.
+   After that it runs by itself about every hour.
+If your repository gets a new name or address, change the address at the
+top of js/air.js.
 
 CHANGE THE COLOURS
 Open css/style.css. The main colours are at the top.
 
 THE OTHER FILES
+  js/air.js    runs the Live air page
+  js/maplibre/ the map software, free to use (licence inside)
+  tools/       gets the official air readings on GitHub
   js/site.js   fills the pages from content.js
   app/         a copy of the test app. When you get a newer app, replace this folder.
   fonts/       the lettering, free to use (licence inside)
