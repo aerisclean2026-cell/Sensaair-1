@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>App | Sensaari</title>
+<meta name="description" content="Connect to a Sensaari product, see its readings and download the saved log.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="draft">Draft website. Products marked “Sample” and all readings are made up.</p>
+<header class="nav"><div class="in"><a class="brand" href="index.html">Sensaari</a><nav aria-label="Pages"><a href="index.html">Home</a><a href="products.html">Products</a><a href="app.html" aria-current=page>App</a><a href="contact.html">Contact</a></nav></div></header>
+<main id="main">
+<section class="band blue"><div class="in two"><div><h1>Connect, see the readings, download the log</h1><p class="lead">This is the test version. Its products and readings are samples, so you can try it without a real product.</p><div class="btns"><a class="btn" href="app/index.html">Open the app full screen</a></div></div><div class="live"><iframe src="app/index.html" title="Sensaari app, test version"></iframe></div><div class="small"><svg class="phone" viewBox="0 0 210 420" role="img" aria-label="The app on a phone, showing sample readings, a chart of the saved log and a Download log button"><rect width="210" height="420" rx="30" fill="#10202f"/><rect x="8" y="8" width="194" height="404" rx="23" fill="#fff"/>
+<path d="M31 8h148a23 23 0 0 1 23 23v117H8V31A23 23 0 0 1 31 8z" fill="#0b4a7f"/><rect x="78" y="16" width="54" height="9" rx="4.500" fill="#10202f"/>
+<g fill="#fff" font-family="'Hanken Grotesk',system-ui,sans-serif"><text x="22" y="58" font-size="17" font-weight="700">Room air monitor</text><text x="22" y="76" font-size="11" fill="#d3e4f2">Connected</text>
+<text x="22" y="106" font-size="11" fill="#d3e4f2">PM2.5</text><text x="22" y="132" font-size="25" font-weight="600">38</text><text x="116" y="106" font-size="11" fill="#d3e4f2">CO₂</text><text x="116" y="132" font-size="25" font-weight="600">760</text></g>
+<g font-family="'Hanken Grotesk',system-ui,sans-serif" fill="#10202f"><text x="22" y="178" font-size="15" font-weight="700">Saved log</text>
+<rect x="22" y="190" width="166" height="28" rx="8" fill="#f3ece4"/><path d="M71 190h54v28H71z"/><text x="46.500" y="208" font-size="11" text-anchor="middle">Today</text><text x="98" y="208" font-size="11" text-anchor="middle" fill="#fff" font-weight="600">7 days</text><text x="156" y="208" font-size="11" text-anchor="middle">30 days</text></g>
+<path d="M22 246h166M22 276h166M22 306h166" stroke="#d9dfe4"/><g transform="translate(22 242) scale(.976 1)"><path d="M0 52C10 44 16 60 26 50S42 18 54 26 70 48 82 38 98 8 112 16 130 40 142 30 158 14 170 22V68H0z" fill="#8fc3e8" opacity=".45"/><path d="M0 52C10 44 16 60 26 50S42 18 54 26 70 48 82 38 98 8 112 16 130 40 142 30 158 14 170 22" fill="none" stroke="#0b5c9e" stroke-width="3" stroke-linecap="round"/></g>
+<rect x="22" y="338" width="166" height="44" rx="10" fill="#c93a14"/><text x="105" y="365" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" font-family="'Hanken Grotesk',system-ui,sans-serif">Download log</text></svg></div></div></section>
+<section class="band"><div class="in two"><div><h2>What you get in the file</h2><p class="lead">A CSV file with one row for each record: the time, the time zone, the product’s serial number and every measurement.</p></div><div style="background:var(--soft)" class="sheet scroll"><table><caption>Made-up sample readings. Some columns are left out here.</caption><thead><tr><th>Time</th><th>PM2.5 (µg/m³)</th><th>CO₂ (ppm)</th><th>Temperature (°C)</th></tr></thead><tbody>
+<tr><td>2026-12-01 09:00</td><td>38</td><td>760</td><td>24.5</td></tr><tr><td>2026-12-01 09:10</td><td>41</td><td>782</td><td>24.6</td></tr><tr><td>2026-12-01 09:20</td><td>40</td><td>805</td><td>24.6</td></tr><tr><td>2026-12-01 09:30</td><td>36</td><td>798</td><td>24.7</td></tr></tbody></table></div></div></section>
+<section class="band soft"><div class="in"><h2>Questions</h2><div style="margin-top:16px">
+<details open><summary>How do I open the log?</summary><p>Double-click the file to open it in Excel. In Google Sheets, choose File, then Import, and pick the file.</p></details>
+<details><summary>Can I choose the dates?</summary><p>Yes. Pick Today, 7 days or 30 days, or tap “Choose dates” and set the first and last day.</p></details>
+<details><summary>What if the product does not answer?</summary><p>Move closer to the product and tap it again in the list.</p></details>
+<details><summary>Why is there a gap in my log?</summary><p>A product saves nothing while it is switched off, so those times have no records.</p></details>
+<details><summary>Is the app on Google Play or the App Store?</summary><p>Not yet. The test version opens in a web browser.</p></details>
+</div></div></section>
+</main>
+<footer class="foot"><div class="in"><a class="brand" href="index.html">Sensaari</a><nav aria-label="Footer"><a href="index.html">Home</a><a href="products.html">Products</a><a href="app.html">App</a><a href="contact.html">Contact</a></nav></div></footer>
+<script src="content.js"></script>
+<script src="js/site.js"></script>
+</body></html>
